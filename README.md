@@ -2,7 +2,7 @@
 
 Use your own picture as the wallpaper behind the Dusk Glass theme. The plugin only has an effect while that theme is active.
 
-![Dusk Glass with a desert dunes wallpaper](images/dunes.png)
+![One Obsidian window shown with three different wallpapers, each with its own matching colours](assets/cover.jpg)
 
 - Upload any picture from your device, or choose one from a folder in your vault
 - Separate wallpapers for desktop and phone
@@ -13,13 +13,17 @@ Use your own picture as the wallpaper behind the Dusk Glass theme. The plugin on
 
 The accent, heading and link colours come from the picture you choose.
 
-**Northern lights**
+**Silk**
 
-![Dusk Glass over northern lights, with blue and green accents](images/aurora.png)
+![Dusk Glass over folded silk, with peach and pink accents](assets/silk.jpg)
 
-**A bright morning:** the panes darken so text stays readable.
+**Alpine sunrise**
 
-![Dusk Glass over a bright morning sky](images/morning.png)
+![Dusk Glass over an alpine sunrise, with violet and coral accents](assets/alpine.jpg)
+
+**Nebula**
+
+![Dusk Glass over a nebula, with blue and pink accents](assets/nebula.jpg)
 
 The wallpapers in these pictures are examples and don't come with the plugin.
 
@@ -28,7 +32,7 @@ The wallpapers in these pictures are examples and don't come with the plugin.
 1. Install and choose the Dusk Glass theme in **Settings → Appearance**.
 2. Turn on this plugin, then run **Upload new wallpaper from device** or **Choose wallpaper from vault folder** from the command palette. Both are also in the plugin's settings:
 
-![The plugin's settings, with buttons to upload an image, choose one from a folder or remove it](images/settings.png)
+![The plugin's settings, with buttons to upload an image, choose one from a folder or remove it](assets/settings.jpg)
 
 Dimming, pane opacity and colour overrides are in the theme's own settings, through the Style Settings plugin.
 
