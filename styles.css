@@ -1,0 +1,35 @@
+.dg-wp-file-input {
+  display: none;
+}
+.dg-wp-suggestion {
+  display: flex;
+  align-items: center;
+}
+.dg-wp-suggestion-image {
+  width: 64px;
+  height: 40px;
+  margin-right: 12px;
+  object-fit: cover;
+  border-radius: var(--radius-s);
+}
+.dg-wp-preview {
+  object-fit: cover;
+  border-radius: var(--radius-m);
+}
+.dg-wp-preview.is-desktop-slot {
+  width: 120px;
+  height: 72px;
+}
+.dg-wp-preview.is-phone-slot {
+  width: 48px;
+  height: 84px;
+}
+.dg-wp-swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  margin-right: 6px;
+  border-radius: 50%;
+  background: var(--dg-wp-swatch);
+  box-shadow: 0 0 0 1px var(--background-modifier-border);
+}
