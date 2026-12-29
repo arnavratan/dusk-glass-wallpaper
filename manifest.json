@@ -1,9 +1,10 @@
 {
   "id": "dusk-glass-wallpaper",
   "name": "Dusk Glass Wallpaper",
-  "version": "1.2.2",
+  "version": "1.2.3",
   "minAppVersion": "1.4.0",
   "description": "Upload an image or pick one from your vault and use it as the wallpaper behind the Dusk Glass theme.",
   "author": "Arnav",
-  "isDesktopOnly": false
+  "isDesktopOnly": false,
+  "fundingUrl": "https://buymeacoffee.com/arnavratan"
 }

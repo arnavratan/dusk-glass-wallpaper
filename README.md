@@ -42,6 +42,10 @@ Uploads are saved as new files in the `Wallpapers` folder of your vault; you can
 
 It works offline: no network use, accounts or tracking.
 
+## Support
+
+If you enjoy this plugin, you can [buy me a coffee](https://buymeacoffee.com/arnavratan). It's free either way.
+
 ## License
 
 [MIT](LICENSE)
