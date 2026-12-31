@@ -1,6 +1,8 @@
 # Dusk Glass Wallpaper
 
-Use your own picture as the wallpaper behind the Dusk Glass theme. The plugin only has an effect while that theme is active.
+Use your own picture as the wallpaper behind the Dusk Glass theme.
+
+> **Requires the [Dusk Glass theme](https://community.obsidian.md/themes/dusk-glass).** This plugin does nothing with other themes. Install the theme and choose it in **Settings → Appearance** first.
 
 ![One Obsidian window shown with three different wallpapers, each with its own matching colours](assets/cover.jpg)
 
@@ -29,7 +31,7 @@ The wallpapers in these pictures are examples and don't come with the plugin.
 
 ## Add your own wallpaper
 
-1. Install and choose the Dusk Glass theme in **Settings → Appearance**.
+1. Install the [Dusk Glass theme](https://community.obsidian.md/themes/dusk-glass) and choose it in **Settings → Appearance**.
 2. Turn on this plugin, then run **Upload new wallpaper from device** or **Choose wallpaper from vault folder** from the command palette. Both are also in the plugin's settings:
 
 ![The plugin's settings, with buttons to upload an image, choose one from a folder or remove it](assets/settings.jpg)
