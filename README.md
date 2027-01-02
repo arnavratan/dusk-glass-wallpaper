@@ -1,5 +1,7 @@
 # Dusk Glass Wallpaper
 
+[![Buy me a coffee](https://img.shields.io/badge/Buy%20me%20a%20coffee-FFDD00?logo=buymeacoffee&logoColor=black)](https://buymeacoffee.com/arnavratan)
+
 Use your own picture as the wallpaper behind the Dusk Glass theme.
 
 > **Requires the [Dusk Glass theme](https://community.obsidian.md/themes/dusk-glass).** This plugin does nothing with other themes. Install the theme and choose it in **Settings → Appearance** first.
